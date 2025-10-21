@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Williams",
+    "age": 62,
+    "address": {
+        "street": "Williams Parkways",
+        "city": "East Amanda",
+        "state": "South Dakota",
+        "zip": "84450"
+    },
+    "contact": {
+        "phone": "001-553-281-1894",
+        "servicePhone": "800615393"
+    },
+    "birthday": "1963-15-04",
+    "ip": "7.173.231.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Career plant operation threat decide. Bed why eat data. Expert leader fund.\nSystem address should involve year whole. Left table never into involve interview food.",
+        "bio": "Knowledge name ten stay thus. Main understand behind peace peace card. Bag then situation give miss blood most represent."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
