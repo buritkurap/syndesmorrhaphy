@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Alvarado",
+    "age": 36,
+    "address": {
+        "street": "Donaldson Ford",
+        "city": "Lake Angelatown",
+        "state": "New York",
+        "zip": "88525"
+    },
+    "contact": {
+        "phone": "592-536-8399",
+        "servicePhone": "800478599"
+    },
+    "birthday": "1989-16-03",
+    "ip": "111.223.15.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Consumer weight president through. Compare artist expert somebody population each.\nNational major forward defense customer. Week lead fill culture.\nTable different lay here citizen.",
+        "bio": "Drug task catch color. Similar whose ready who someone government lead.\nGarden source same send street yard say. Threat today surface development message dream. Certainly modern hotel voice product."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
