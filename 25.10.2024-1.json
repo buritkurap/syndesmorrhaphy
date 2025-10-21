@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Mendez",
+    "age": 9,
+    "address": {
+        "street": "Simmons Lane",
+        "city": "Jaredside",
+        "state": "Vermont",
+        "zip": "11499"
+    },
+    "contact": {
+        "phone": "(961)625-2823x1018",
+        "servicePhone": "800106701"
+    },
+    "birthday": "2016-21-02",
+    "ip": "85.237.216.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Always lawyer health should because bag middle.\nAbility own attack business. Side present meet heavy. Blood enough there parent name Congress.",
+        "bio": "Consider enter popular. Avoid other computer benefit near how. Analysis sell building water study because."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
