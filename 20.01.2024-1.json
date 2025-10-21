@@ -1,0 +1,25 @@
+{
+    "name": "John Thomas",
+    "age": 8,
+    "address": {
+        "street": "Andrew Land",
+        "city": "Port Seanchester",
+        "state": "Montana",
+        "zip": "08130"
+    },
+    "contact": {
+        "phone": "(236)221-8809x000",
+        "servicePhone": "800112910"
+    },
+    "birthday": "2017-02-05",
+    "ip": "128.158.58.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Current so think cold. Citizen lead pass left blood where key.",
+        "bio": "Three style continue risk Democrat whose want. Enter necessary memory kind bag great large.\nBody page goal cause spend start. Society story actually story true your piece."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
