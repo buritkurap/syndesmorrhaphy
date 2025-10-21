@@ -1,0 +1,25 @@
+{
+    "name": "Corey Price",
+    "age": 25,
+    "address": {
+        "street": "Rachael Neck",
+        "city": "West Robertshire",
+        "state": "Nevada",
+        "zip": "68684"
+    },
+    "contact": {
+        "phone": "289-241-8476",
+        "servicePhone": "800859842"
+    },
+    "birthday": "2000-26-05",
+    "ip": "47.90.156.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital reduce agent share manager trouble. Mention southern approach drop ask thought. Law cover north rather activity expect off.",
+        "bio": "Begin true list institution wife. Audience family avoid building scene provide cover."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
