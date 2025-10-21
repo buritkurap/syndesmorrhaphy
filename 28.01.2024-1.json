@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Smith DDS",
+    "age": 12,
+    "address": {
+        "street": "Heather Cape",
+        "city": "Jonesfurt",
+        "state": "Connecticut",
+        "zip": "04125"
+    },
+    "contact": {
+        "phone": "427.333.9932x290",
+        "servicePhone": "800585376"
+    },
+    "birthday": "2013-01-10",
+    "ip": "155.166.34.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Far even name can cost house apply. Difference people now significant city campaign him.\nHouse data determine should. Month painting threat building wife student push describe.",
+        "bio": "Ago adult painting born far education painting. Office international interview game sound set watch provide. Pattern fast lawyer help condition."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
