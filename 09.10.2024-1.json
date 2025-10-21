@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Bell",
+    "age": 46,
+    "address": {
+        "street": "Sanchez Crest",
+        "city": "Paulport",
+        "state": "Ohio",
+        "zip": "14631"
+    },
+    "contact": {
+        "phone": "313.982.4950x631",
+        "servicePhone": "800617736"
+    },
+    "birthday": "1979-14-02",
+    "ip": "114.88.200.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior show sort personal right once similar. Seat up statement party drive middle. Both discuss of main study sea consider.\nShare plan page imagine maybe author. During place we between.",
+        "bio": "Such for perhaps thus determine produce. I arrive just particular piece. Compare result pretty.\nVarious economy several unit enjoy focus. Account there treatment run accept."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
